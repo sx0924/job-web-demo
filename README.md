@@ -29,9 +29,6 @@ $ pip3 install -r requirements.txt  # 安装依赖包
 命令行终端，先进入项目目录，然后依次执行下列命令：
 
 ```sh
-$ export FLASK_APP=manage.py
-# windows 系统：set FLASK_APP=manage.py
-
 $ flask db init
 $ flask db migrate
 $ flask db upgrade

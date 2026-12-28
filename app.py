@@ -4,16 +4,16 @@
 项目入口文件。
 
 两种使用方式：
-1. 直接运行：python manage.py
+1. 直接运行：python app.py
    启动 Flask 自带的开发服务器（默认 http://127.0.0.1:5000）。
 
 2. 给 Flask CLI 使用：
-   set FLASK_APP=manage.py
+   set FLASK_APP=app.py
    flask db init / migrate / upgrade   （数据库迁移命令）
    flask run                            （启动服务）
    Flask CLI 会自动在本模块里找名为 app 或 create_app 的对象。
 
-注意：app 在模块顶层就创建了，所以 FLASK_APP=manage.py 时，
+注意：app 在模块顶层就创建了，所以 FLASK_APP=app.py 时，
 flask db 命令执行前就会加载整个应用（包括数据库、蓝图等）。
 """
 
