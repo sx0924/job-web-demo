@@ -9,8 +9,8 @@
 
 #### 1. 安装 Python 依赖
 ```sh
-$ virtualenv venv 					# 使用 virtualenv 创建一个名为 venv 的虚拟环境
-$ venv\Scripts\activate				# 启动 venv 虚拟环境
+$ virtualenv venv                   # 使用 virtualenv 创建一个名为 venv 的虚拟环境
+$ venv\Scripts\activate             # 启动 venv 虚拟环境
 $ pip3 install -r requirements.txt  # 安装依赖包
 ```
 
